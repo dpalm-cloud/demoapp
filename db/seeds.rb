@@ -5,5 +5,24 @@
 # Example:
 #
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
-#     MovieGenre.find_or_create_by!(name: genre_name)
-#   end
+#    
+ Category.create(name: "Sports")
+ #
+#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
+#    
+ Category.create(name: "Politics")
+
+ #
+#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
+#    
+ Category.create(name: "Local")
+#
+#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
+#    
+ Category.create(name: "National")
+
+ #
+#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
+#    
+ Category.create(name: "Global")
+ #   end
